@@ -21994,5 +21994,18 @@
     "start_date_local": "2026-11-27T12:26:47Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 5006.2,
+    "elevation_gain": 39.0,
+    "id": "21158496793",
+    "moving_time": 2787.0,
+    "name": "Evening Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-28T20:10:12Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
