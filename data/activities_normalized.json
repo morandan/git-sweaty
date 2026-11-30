@@ -22007,5 +22007,18 @@
     "start_date_local": "2026-11-28T20:10:12Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 30114.0,
+    "elevation_gain": 250.0,
+    "id": "21168318168",
+    "moving_time": 3626.0,
+    "name": "Zwift - Following The Efforts",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-29T15:26:13Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
