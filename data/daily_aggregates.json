@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T03:12:20.805050+00:00",
+  "generated_at": "2026-12-01T10:28:25.526786+00:00",
   "years": {
     "2022": {
       "Run": {
@@ -12586,6 +12586,15 @@
           "distance": 5018.2,
           "elevation_gain": 38.0,
           "moving_time": 1456.0
+        },
+        "2026-11-30": {
+          "activity_ids": [
+            "21180110854"
+          ],
+          "count": 1,
+          "distance": 5307.8,
+          "elevation_gain": 47.0,
+          "moving_time": 1777.0
         }
       },
       "Swim": {
@@ -13162,6 +13171,15 @@
           "distance": 30114.0,
           "elevation_gain": 250.0,
           "moving_time": 3626.0
+        },
+        "2026-11-30": {
+          "activity_ids": [
+            "21176491239"
+          ],
+          "count": 1,
+          "distance": 28235.0,
+          "elevation_gain": 365.0,
+          "moving_time": 3614.0
         }
       },
       "Walk": {

@@ -22020,5 +22020,31 @@
     "start_date_local": "2026-11-29T15:26:13Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 28235.0,
+    "elevation_gain": 365.0,
+    "id": "21176491239",
+    "moving_time": 3614.0,
+    "name": "Zwift - Zwift Pro Training Camp: INEOS Grenadiers | Geraint Thomas",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-30T12:11:15Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 5307.8,
+    "elevation_gain": 47.0,
+    "id": "21180110854",
+    "moving_time": 1777.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-30T18:32:43Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
