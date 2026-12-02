@@ -15263,6 +15263,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21180110854",
       "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 21,
+      "name": "Night Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21195133535",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -29572,6 +29581,15 @@
           "distance": 5006.2,
           "elevation_gain": 39.0,
           "moving_time": 2787.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "21195133535"
+          ],
+          "count": 1,
+          "distance": 5015.3,
+          "elevation_gain": 42.0,
+          "moving_time": 2602.0
         }
       },
       "Workout": {
@@ -30235,7 +30253,7 @@
       }
     }
   },
-  "generated_at": "2026-12-01T10:28:25.545803+00:00",
+  "generated_at": "2026-12-02T17:17:42.160388+00:00",
   "other_bucket": "OtherSports",
   "repo": "morandan/git-sweaty",
   "source": "strava",
