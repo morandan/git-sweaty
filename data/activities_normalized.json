@@ -22111,5 +22111,18 @@
     "start_date_local": "2026-12-05T06:33:05Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 16497.8,
+    "elevation_gain": 350.0,
+    "id": "21250056825",
+    "moving_time": 2416.0,
+    "name": "Zwift - Hilltop Hustle in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-06T12:44:55Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
