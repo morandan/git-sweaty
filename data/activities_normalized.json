@@ -22124,5 +22124,44 @@
     "start_date_local": "2026-12-06T12:44:55Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 10740.9,
+    "elevation_gain": 80.0,
+    "id": "21259978448",
+    "moving_time": 1237.0,
+    "name": "Zwift - Zwiftmas Stage 3 Fine and Sandy in Makuri Islands",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-07T12:03:39Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 7171.1,
+    "elevation_gain": 146.0,
+    "id": "21260213288",
+    "moving_time": 935.0,
+    "name": "Zwift - Zwiftmas Stage 4 Grand Central Circuit in New York",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-07T12:29:59Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 5087.6,
+    "elevation_gain": 38.0,
+    "id": "21264232544",
+    "moving_time": 1802.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-07T18:33:56Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

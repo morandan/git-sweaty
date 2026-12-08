@@ -15317,6 +15317,33 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21250056825",
       "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 12,
+      "name": "Zwift - Zwiftmas Stage 3 Fine and Sandy in Makuri Islands",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21259978448",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 12,
+      "name": "Zwift - Zwiftmas Stage 4 Grand Central Circuit in New York",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21260213288",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 18,
+      "name": "Evening Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21264232544",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -27932,6 +27959,15 @@
           "distance": 10070.5,
           "elevation_gain": 24.0,
           "moving_time": 3080.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21264232544"
+          ],
+          "count": 1,
+          "distance": 5087.6,
+          "elevation_gain": 38.0,
+          "moving_time": 1802.0
         }
       },
       "Swim": {
@@ -28544,6 +28580,16 @@
           "distance": 16497.8,
           "elevation_gain": 350.0,
           "moving_time": 2416.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21259978448",
+            "21260213288"
+          ],
+          "count": 2,
+          "distance": 17912.0,
+          "elevation_gain": 226.0,
+          "moving_time": 2172.0
         }
       },
       "Walk": {
@@ -30343,7 +30389,7 @@
       }
     }
   },
-  "generated_at": "2026-12-07T03:05:40.608704+00:00",
+  "generated_at": "2026-12-08T07:27:33.883610+00:00",
   "other_bucket": "OtherSports",
   "repo": "morandan/git-sweaty",
   "source": "strava",
