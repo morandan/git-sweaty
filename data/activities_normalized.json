@@ -22163,5 +22163,18 @@
     "start_date_local": "2026-12-07T18:33:56Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 25197.4,
+    "elevation_gain": 18.0,
+    "id": "21278051571",
+    "moving_time": 2470.0,
+    "name": "Zwift - 4 x 4 Min Lightning Laps in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-08T19:54:20Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
