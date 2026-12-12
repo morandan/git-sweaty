@@ -15371,6 +15371,33 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21302342172",
       "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 12,
+      "name": "Zwift - Zwiftmas Stage 5 The Epiloch in Scotland",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21307671708",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 12,
+      "name": "Zwift - Zwiftmas Stage 6 Croissant in France",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21307920581",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 12,
+      "name": "Zwift - Zwiftmas Stage 7 Cobbled Climbs in Richmond",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21308189184",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28635,6 +28662,17 @@
           "distance": 25197.4,
           "elevation_gain": 18.0,
           "moving_time": 2470.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "21307671708",
+            "21307920581",
+            "21308189184"
+          ],
+          "count": 3,
+          "distance": 30642.899999999998,
+          "elevation_gain": 281.0,
+          "moving_time": 3477.0
         }
       },
       "Walk": {
@@ -30443,7 +30481,7 @@
       }
     }
   },
-  "generated_at": "2026-12-11T11:26:43.415277+00:00",
+  "generated_at": "2026-12-12T11:44:49.609548+00:00",
   "other_bucket": "OtherSports",
   "repo": "morandan/git-sweaty",
   "source": "strava",

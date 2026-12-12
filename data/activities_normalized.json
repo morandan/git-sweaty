@@ -22202,5 +22202,44 @@
     "start_date_local": "2026-12-10T21:25:13Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 8277.3,
+    "elevation_gain": 71.0,
+    "id": "21307671708",
+    "moving_time": 926.0,
+    "name": "Zwift - Zwiftmas Stage 5 The Epiloch in Scotland",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-11T12:07:17Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 12568.9,
+    "elevation_gain": 71.0,
+    "id": "21307920581",
+    "moving_time": 1328.0,
+    "name": "Zwift - Zwiftmas Stage 6 Croissant in France",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-11T12:24:18Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 9796.7,
+    "elevation_gain": 139.0,
+    "id": "21308189184",
+    "moving_time": 1223.0,
+    "name": "Zwift - Zwiftmas Stage 7 Cobbled Climbs in Richmond",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-11T12:51:41Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
