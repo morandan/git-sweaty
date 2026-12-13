@@ -15398,6 +15398,33 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21308189184",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 14,
+      "name": "Zwift - Zwiftmas Stage 8 Innsbruckring in Innsbruck",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21320298322",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 14,
+      "name": "Zwift - Zwiftmas Stage 9 Lutece Express in Paris",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21320537168",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 14,
+      "name": "Zwift - Zwiftmas Stage 10 Beach Island Loop in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21320936357",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28673,6 +28700,17 @@
           "distance": 30642.899999999998,
           "elevation_gain": 281.0,
           "moving_time": 3477.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21320298322",
+            "21320537168",
+            "21320936357"
+          ],
+          "count": 3,
+          "distance": 32887.9,
+          "elevation_gain": 188.0,
+          "moving_time": 3623.0
         }
       },
       "Walk": {
@@ -30481,7 +30519,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T11:44:49.609548+00:00",
+  "generated_at": "2026-12-13T09:29:22.340685+00:00",
   "other_bucket": "OtherSports",
   "repo": "morandan/git-sweaty",
   "source": "strava",

@@ -22241,5 +22241,44 @@
     "start_date_local": "2026-12-11T12:51:41Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 9480.5,
+    "elevation_gain": 78.0,
+    "id": "21320298322",
+    "moving_time": 1035.0,
+    "name": "Zwift - Zwiftmas Stage 8 Innsbruckring in Innsbruck",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-12T14:04:29Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 10220.3,
+    "elevation_gain": 61.0,
+    "id": "21320537168",
+    "moving_time": 1092.0,
+    "name": "Zwift - Zwiftmas Stage 9 Lutece Express in Paris",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-12T14:22:45Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 13187.1,
+    "elevation_gain": 49.0,
+    "id": "21320936357",
+    "moving_time": 1496.0,
+    "name": "Zwift - Zwiftmas Stage 10 Beach Island Loop in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-12T14:46:32Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
