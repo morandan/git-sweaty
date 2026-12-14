@@ -22280,5 +22280,18 @@
     "start_date_local": "2026-12-12T14:46:32Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 15372.9,
+    "elevation_gain": 65.0,
+    "id": "21334888461",
+    "moving_time": 1537.0,
+    "name": "Zwift - Zwiftmas Stage 11 Greater London Flat in London",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T17:31:15Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
