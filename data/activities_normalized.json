@@ -22345,5 +22345,31 @@
     "start_date_local": "2026-12-17T23:47:12Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 15221.0,
+    "elevation_gain": 73.0,
+    "id": "21391818835",
+    "moving_time": 1679.0,
+    "name": "Zwift - Zwiftmas Stage 12 Neon Flats in Makuri Islands",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-18T20:33:37Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 13480.5,
+    "elevation_gain": 216.0,
+    "id": "21392066347",
+    "moving_time": 1815.0,
+    "name": "Zwift - Zwiftmas Stage 13 Lady Liberty in New York",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-18T21:06:37Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
