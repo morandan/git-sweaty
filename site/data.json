@@ -15488,6 +15488,33 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21392066347",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 14,
+      "name": "Zwift - Zwiftmas Stage 14 D\u00f9n Dash in Scotland",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21399938526",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 15,
+      "name": "Zwift - Zwiftmas Stage 15 Three Village Loop in Makuri Islands",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21400196546",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 15,
+      "name": "Zwift - Zwiftmas Stage 16 Richmond Circuit in Richmond",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21400635605",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28820,6 +28847,17 @@
           "distance": 28701.5,
           "elevation_gain": 289.0,
           "moving_time": 3494.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21399938526",
+            "21400196546",
+            "21400635605"
+          ],
+          "count": 3,
+          "distance": 40427.0,
+          "elevation_gain": 392.0,
+          "moving_time": 4858.0
         }
       },
       "Walk": {
@@ -30637,7 +30675,7 @@
       }
     }
   },
-  "generated_at": "2026-12-19T01:03:29.197061+00:00",
+  "generated_at": "2026-12-20T00:34:21.768476+00:00",
   "other_bucket": "OtherSports",
   "repo": "morandan/git-sweaty",
   "source": "strava",
