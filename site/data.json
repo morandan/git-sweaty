@@ -15524,6 +15524,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21412068738",
       "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 8,
+      "name": "New Brighton Munros Half Marathon 2026",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21418449340",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28184,6 +28193,15 @@
           "distance": 5014.8,
           "elevation_gain": 42.0,
           "moving_time": 1387.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21418449340"
+          ],
+          "count": 1,
+          "distance": 21307.7,
+          "elevation_gain": 568.0,
+          "moving_time": 7594.0
         }
       },
       "Swim": {
@@ -30693,7 +30711,7 @@
       }
     }
   },
-  "generated_at": "2026-12-21T00:58:19.167842+00:00",
+  "generated_at": "2026-12-22T03:06:24.339745+00:00",
   "other_bucket": "OtherSports",
   "repo": "morandan/git-sweaty",
   "source": "strava",
