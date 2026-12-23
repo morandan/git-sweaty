@@ -15533,6 +15533,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21418449340",
       "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 12,
+      "name": "Lunch Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21431283208",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -30048,6 +30057,15 @@
           "distance": 8211.1,
           "elevation_gain": 71.0,
           "moving_time": 4450.0
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "21431283208"
+          ],
+          "count": 1,
+          "distance": 5007.5,
+          "elevation_gain": 38.0,
+          "moving_time": 2936.0
         }
       },
       "Workout": {
@@ -30711,7 +30729,7 @@
       }
     }
   },
-  "generated_at": "2026-12-22T03:06:24.339745+00:00",
+  "generated_at": "2026-12-23T01:59:37.007010+00:00",
   "other_bucket": "OtherSports",
   "repo": "morandan/git-sweaty",
   "source": "strava",
