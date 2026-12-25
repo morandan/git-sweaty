@@ -22462,5 +22462,57 @@
     "start_date_local": "2026-12-23T18:08:34Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 9391.4,
+    "elevation_gain": 108.0,
+    "id": "21458104001",
+    "moving_time": 1151.0,
+    "name": "Zwift - Zwiftmas Stage 18 Hilly Route in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-24T19:19:05Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 12201.4,
+    "elevation_gain": 114.0,
+    "id": "21458234113",
+    "moving_time": 1443.0,
+    "name": "Zwift - Zwiftmas Stage 19 London Flat in London",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-24T19:39:11Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 12685.3,
+    "elevation_gain": 68.0,
+    "id": "21458378779",
+    "moving_time": 1529.0,
+    "name": "Zwift - Zwiftmas Stsge 20 Sprinter's Playground in Makuri Islands",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-24T20:06:44Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 9905.3,
+    "elevation_gain": 134.0,
+    "id": "21458488812",
+    "moving_time": 1156.0,
+    "name": "Zwift - Zwiftmas Stage 21 Park Perimeter Loop in New York",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-24T20:34:39Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
