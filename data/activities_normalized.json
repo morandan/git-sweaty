@@ -22579,5 +22579,18 @@
     "start_date_local": "2026-12-27T15:34:22Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 28110.3,
+    "elevation_gain": 102.0,
+    "id": "21500851162",
+    "moving_time": 3019.0,
+    "name": "Zwift - Watopia's Waistband in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-28T18:28:50Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

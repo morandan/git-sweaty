@@ -15632,6 +15632,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21487455384",
       "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 18,
+      "name": "Zwift - Watopia's Waistband in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21500851162",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -29025,6 +29034,15 @@
           "distance": 37695.6,
           "elevation_gain": 242.0,
           "moving_time": 4346.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21500851162"
+          ],
+          "count": 1,
+          "distance": 28110.3,
+          "elevation_gain": 102.0,
+          "moving_time": 3019.0
         }
       },
       "Walk": {
@@ -30869,7 +30887,7 @@
       }
     }
   },
-  "generated_at": "2026-12-28T01:58:24.811047+00:00",
+  "generated_at": "2026-12-29T04:09:10.647771+00:00",
   "other_bucket": "OtherSports",
   "repo": "morandan/git-sweaty",
   "source": "strava",
