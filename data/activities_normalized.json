@@ -22618,5 +22618,18 @@
     "start_date_local": "2026-12-30T18:03:29Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 50166.5,
+    "elevation_gain": 270.0,
+    "id": "21534568817",
+    "moving_time": 5982.0,
+    "name": "Zwift - The Big Ring in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-31T12:05:34Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

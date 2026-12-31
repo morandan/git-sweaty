@@ -15659,6 +15659,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21525597688",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 12,
+      "name": "Zwift - The Big Ring in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21534568817",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -29070,6 +29079,15 @@
           "distance": 28110.3,
           "elevation_gain": 102.0,
           "moving_time": 3019.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21534568817"
+          ],
+          "count": 1,
+          "distance": 50166.5,
+          "elevation_gain": 270.0,
+          "moving_time": 5982.0
         }
       },
       "Walk": {
@@ -30923,7 +30941,7 @@
       }
     }
   },
-  "generated_at": "2026-12-31T02:17:20.005367+00:00",
+  "generated_at": "2026-12-31T14:02:30.052682+00:00",
   "other_bucket": "OtherSports",
   "repo": "morandan/git-sweaty",
   "source": "strava",
